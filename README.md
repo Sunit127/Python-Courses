@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 54 completed on November 23, 2026.
+**Current progress:** Day 55 completed on November 29, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -144,7 +144,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 52 | Multi-region failover, replication lag, and split-brain prevention | [Day_052_Multi_Region_Failover_Replication_Lag_and_Split_Brain_Prevention.py](Day_052_Multi_Region_Failover_Replication_Lag_and_Split_Brain_Prevention.py) |
 | 53 | Distributed consensus, leader election, and membership changes | [Day_053_Distributed_Consensus_Leader_Election_and_Membership_Changes.py](Day_053_Distributed_Consensus_Leader_Election_and_Membership_Changes.py) |
 | 54 | CPython internals, memory behavior, and descriptors | [Day_054_CPython_Internals_Memory_Behavior_and_Descriptors.py](Day_054_CPython_Internals_Memory_Behavior_and_Descriptors.py) |
+| 55 | Bytecode inspection, ASTs, import hooks, and metaprogramming | [Day_055_Bytecode_ASTs_Import_Hooks_and_Metaprogramming.py](Day_055_Bytecode_ASTs_Import_Hooks_and_Metaprogramming.py) |
 
-> **Next lesson:** Day 55 — Bytecode inspection, ASTs, import hooks, and metaprogramming.
+> **Next lesson:** Day 56 — Advanced typing, overloads, ParamSpec, and type-safe plugin contracts.
 
 ---
