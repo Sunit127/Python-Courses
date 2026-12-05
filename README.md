@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 55 completed on November 29, 2026.
+**Current progress:** Day 56 completed on December 5, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -145,7 +145,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 53 | Distributed consensus, leader election, and membership changes | [Day_053_Distributed_Consensus_Leader_Election_and_Membership_Changes.py](Day_053_Distributed_Consensus_Leader_Election_and_Membership_Changes.py) |
 | 54 | CPython internals, memory behavior, and descriptors | [Day_054_CPython_Internals_Memory_Behavior_and_Descriptors.py](Day_054_CPython_Internals_Memory_Behavior_and_Descriptors.py) |
 | 55 | Bytecode inspection, ASTs, import hooks, and metaprogramming | [Day_055_Bytecode_ASTs_Import_Hooks_and_Metaprogramming.py](Day_055_Bytecode_ASTs_Import_Hooks_and_Metaprogramming.py) |
+| 56 | Advanced typing, overloads, ParamSpec, and type-safe plugin contracts | [Day_056_Advanced_Typing_Overloads_ParamSpec_and_Type_Safe_Plugins.py](Day_056_Advanced_Typing_Overloads_ParamSpec_and_Type_Safe_Plugins.py) |
 
-> **Next lesson:** Day 56 — Advanced typing, overloads, ParamSpec, and type-safe plugin contracts.
+> **Next lesson:** Day 57 — Binary data, the buffer protocol, memoryview, and zero-copy pipelines.
 
 ---
