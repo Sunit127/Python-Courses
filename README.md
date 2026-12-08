@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 58 completed on December 7, 2026.
+**Current progress:** Day 59 completed on December 8, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -147,8 +147,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 55 | Bytecode inspection, ASTs, import hooks, and metaprogramming | [Day_055_Bytecode_ASTs_Import_Hooks_and_Metaprogramming.py](Day_055_Bytecode_ASTs_Import_Hooks_and_Metaprogramming.py) |
 | 56 | Advanced typing, overloads, ParamSpec, and type-safe plugin contracts | [Day_056_Advanced_Typing_Overloads_ParamSpec_and_Type_Safe_Plugins.py](Day_056_Advanced_Typing_Overloads_ParamSpec_and_Type_Safe_Plugins.py) |
 | 57 | Binary data, the buffer protocol, memoryview, and zero-copy pipelines | [Day_057_Binary_Data_Buffer_Protocol_Memoryview_and_Zero_Copy_Pipelines.py](Day_057_Binary_Data_Buffer_Protocol_Memoryview_and_Zero_Copy_Pipelines.py) |
-| 58 | Foreign function interfaces with ctypes and safe native boundaries | [Day_058_Foreign_Function_Interfaces_with_Ctypes_and_Safe_Native_Boundaries.py](Day_058_Foreign_Function_Interfaces_with_Ctypes_and_Safe_Native_Boundaries.py) |
+| 58 | Foreign function interfaces with ctypes and safe native boundaries | [Day_058_Foreign_Function_Interfaces_with_Ctypes_and_Safe_Native_Boundaries.py](Day_058_Foreign_Function_Interfaces_with_Ctypes_and_Safe_Native_Boundaries.py) |\n| 59 | Shared memory, memory-mapped files, and zero-copy IPC | [Day_059_Shared_Memory_Memory_Mapped_Files_and_Zero_Copy_IPC.py](Day_059_Shared_Memory_Memory_Mapped_Files_and_Zero_Copy_IPC.py) |
 
-> **Next lesson:** Day 59 — Shared memory, memory-mapped files, and zero-copy IPC.
+> **Next lesson:** Day 60 — Process isolation, subprocess supervision, and secure worker protocols.
 
 ---
