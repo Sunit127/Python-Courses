@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 60 completed on December 12, 2026.
+**Current progress:** Day 61 completed on December 14, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -150,7 +150,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 58 | Foreign function interfaces with ctypes and safe native boundaries | [Day_058_Foreign_Function_Interfaces_with_Ctypes_and_Safe_Native_Boundaries.py](Day_058_Foreign_Function_Interfaces_with_Ctypes_and_Safe_Native_Boundaries.py) |
 | 59 | Shared memory, memory-mapped files, and zero-copy IPC | [Day_059_Shared_Memory_Memory_Mapped_Files_and_Zero_Copy_IPC.py](Day_059_Shared_Memory_Memory_Mapped_Files_and_Zero_Copy_IPC.py) |
 | 60 | Process isolation, subprocess supervision, and secure worker protocols | [Day_060_Process_Isolation_Subprocess_Supervision_and_Secure_Worker_Protocols.py](Day_060_Process_Isolation_Subprocess_Supervision_and_Secure_Worker_Protocols.py) |
+| 61 | Property-based testing, fuzzing, and adversarial validation | [Day_061_Property_Based_Testing_Fuzzing_and_Adversarial_Validation.py](Day_061_Property_Based_Testing_Fuzzing_and_Adversarial_Validation.py) |
 
-> **Next lesson:** Day 61 — Property-based testing, fuzzing, and adversarial validation.
+> **Next lesson:** Day 62 — Mutation testing, coverage quality, and test-suite architecture.
 
 ---
