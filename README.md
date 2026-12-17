@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 63 completed on December 16, 2026.
+**Current progress:** Day 64 completed on December 17, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -153,7 +153,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 61 | Property-based testing, fuzzing, and adversarial validation | [Day_061_Property_Based_Testing_Fuzzing_and_Adversarial_Validation.py](Day_061_Property_Based_Testing_Fuzzing_and_Adversarial_Validation.py) |
 | 62 | Mutation testing, coverage quality, and test-suite architecture | [Day_062_Mutation_Testing_Coverage_Quality_and_Test_Suite_Architecture.py](Day_062_Mutation_Testing_Coverage_Quality_and_Test_Suite_Architecture.py) |
 | 63 | Differential testing, regression corpora, and hermetic test environments | [Day_063_Differential_Testing_Regression_Corpora_and_Hermetic_Test_Environments.py](Day_063_Differential_Testing_Regression_Corpora_and_Hermetic_Test_Environments.py) |
+| 64 | Benchmark engineering, statistical performance testing, and regression gates | [Day_064_Benchmark_Engineering_Statistical_Performance_Testing_and_Regression_Gates.py](Day_064_Benchmark_Engineering_Statistical_Performance_Testing_and_Regression_Gates.py) |
 
-> **Next lesson:** Day 64 — Benchmark engineering, statistical performance testing, and regression gates.
+> **Next lesson:** Day 65 — Memory leak forensics, allocation tracing, and resource-lifetime regression gates.
 
 ---
