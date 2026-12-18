@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 64 completed on December 17, 2026.
+**Current progress:** Day 65 completed on December 18, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -154,7 +154,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 62 | Mutation testing, coverage quality, and test-suite architecture | [Day_062_Mutation_Testing_Coverage_Quality_and_Test_Suite_Architecture.py](Day_062_Mutation_Testing_Coverage_Quality_and_Test_Suite_Architecture.py) |
 | 63 | Differential testing, regression corpora, and hermetic test environments | [Day_063_Differential_Testing_Regression_Corpora_and_Hermetic_Test_Environments.py](Day_063_Differential_Testing_Regression_Corpora_and_Hermetic_Test_Environments.py) |
 | 64 | Benchmark engineering, statistical performance testing, and regression gates | [Day_064_Benchmark_Engineering_Statistical_Performance_Testing_and_Regression_Gates.py](Day_064_Benchmark_Engineering_Statistical_Performance_Testing_and_Regression_Gates.py) |
+| 65 | Memory leak forensics, allocation tracing, and resource-lifetime regression gates | [Day_065_Memory_Leak_Forensics_Allocation_Tracing_and_Resource_Lifetime_Gates.py](Day_065_Memory_Leak_Forensics_Allocation_Tracing_and_Resource_Lifetime_Gates.py) |
 
-> **Next lesson:** Day 65 — Memory leak forensics, allocation tracing, and resource-lifetime regression gates.
+> **Next lesson:** Day 66 — Async service profiling, event-loop lag, and backpressure diagnostics.
 
 ---
