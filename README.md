@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 65 completed on December 18, 2026.
+**Current progress:** Day 66 completed on December 19, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -155,7 +155,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 63 | Differential testing, regression corpora, and hermetic test environments | [Day_063_Differential_Testing_Regression_Corpora_and_Hermetic_Test_Environments.py](Day_063_Differential_Testing_Regression_Corpora_and_Hermetic_Test_Environments.py) |
 | 64 | Benchmark engineering, statistical performance testing, and regression gates | [Day_064_Benchmark_Engineering_Statistical_Performance_Testing_and_Regression_Gates.py](Day_064_Benchmark_Engineering_Statistical_Performance_Testing_and_Regression_Gates.py) |
 | 65 | Memory leak forensics, allocation tracing, and resource-lifetime regression gates | [Day_065_Memory_Leak_Forensics_Allocation_Tracing_and_Resource_Lifetime_Gates.py](Day_065_Memory_Leak_Forensics_Allocation_Tracing_and_Resource_Lifetime_Gates.py) |
+| 66 | Async service profiling, event-loop lag, and backpressure diagnostics | [Day_066_Async_Service_Profiling_Event_Loop_Lag_and_Backpressure_Diagnostics.py](Day_066_Async_Service_Profiling_Event_Loop_Lag_and_Backpressure_Diagnostics.py) |
 
-> **Next lesson:** Day 66 — Async service profiling, event-loop lag, and backpressure diagnostics.
+> **Next lesson:** Day 67 — Structured concurrency, deadline budgets, and async failure containment.
 
 ---
