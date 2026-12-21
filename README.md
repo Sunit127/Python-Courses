@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 67 completed on December 20, 2026.
+**Current progress:** Day 68 completed on December 21, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -157,7 +157,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 65 | Memory leak forensics, allocation tracing, and resource-lifetime regression gates | [Day_065_Memory_Leak_Forensics_Allocation_Tracing_and_Resource_Lifetime_Gates.py](Day_065_Memory_Leak_Forensics_Allocation_Tracing_and_Resource_Lifetime_Gates.py) |
 | 66 | Async service profiling, event-loop lag, and backpressure diagnostics | [Day_066_Async_Service_Profiling_Event_Loop_Lag_and_Backpressure_Diagnostics.py](Day_066_Async_Service_Profiling_Event_Loop_Lag_and_Backpressure_Diagnostics.py) |
 | 67 | Structured concurrency, deadline budgets, and async failure containment | [Day_067_Structured_Concurrency_Deadline_Budgets_and_Async_Failure_Containment.py](Day_067_Structured_Concurrency_Deadline_Budgets_and_Async_Failure_Containment.py) |
+| 68 | Resilient async clients, retry budgets, circuit breakers, and hedged requests | [Day_068_Resilient_Async_Clients_Retry_Budgets_Circuit_Breakers_and_Hedged_Requests.py](Day_068_Resilient_Async_Clients_Retry_Budgets_Circuit_Breakers_and_Hedged_Requests.py) |
 
-> **Next lesson:** Day 68 — Resilient async clients, retry budgets, circuit breakers, and hedged requests.
+> **Next lesson:** Day 69 — Adaptive concurrency control, bulkheads, and dependency load shedding.
 
 ---
