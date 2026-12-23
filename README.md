@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 69 completed on December 22, 2026.
+**Current progress:** Day 70 completed on December 23, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -159,7 +159,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 67 | Structured concurrency, deadline budgets, and async failure containment | [Day_067_Structured_Concurrency_Deadline_Budgets_and_Async_Failure_Containment.py](Day_067_Structured_Concurrency_Deadline_Budgets_and_Async_Failure_Containment.py) |
 | 68 | Resilient async clients, retry budgets, circuit breakers, and hedged requests | [Day_068_Resilient_Async_Clients_Retry_Budgets_Circuit_Breakers_and_Hedged_Requests.py](Day_068_Resilient_Async_Clients_Retry_Budgets_Circuit_Breakers_and_Hedged_Requests.py) |
 | 69 | Adaptive concurrency control, bulkheads, and dependency load shedding | [Day_069_Adaptive_Concurrency_Bulkheads_and_Dependency_Load_Shedding.py](Day_069_Adaptive_Concurrency_Bulkheads_and_Dependency_Load_Shedding.py) |
+| 70 | Fair queuing, priority admission, and overload-aware scheduling | [Day_070_Fair_Queuing_Priority_Admission_and_Overload_Aware_Scheduling.py](Day_070_Fair_Queuing_Priority_Admission_and_Overload_Aware_Scheduling.py) |
 
-> **Next lesson:** Day 70 — Fair queuing, priority admission, and overload-aware scheduling.
+> **Next lesson:** Day 71 — Distributed rate limits, quota enforcement, and retry-storm containment.
 
 ---
