@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 73 completed on December 26, 2026.
+**Current progress:** Day 74 completed on December 27, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -163,7 +163,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 71 | Distributed rate limits, quota enforcement, and retry-storm containment | [Day_071_Distributed_Rate_Limits_Quota_Enforcement_and_Retry_Storm_Containment.py](Day_071_Distributed_Rate_Limits_Quota_Enforcement_and_Retry_Storm_Containment.py) |
 | 72 | Distributed tracing, context propagation, and tail-based sampling | [Day_072_Distributed_Tracing_Context_Propagation_and_Tail_Based_Sampling.py](Day_072_Distributed_Tracing_Context_Propagation_and_Tail_Based_Sampling.py) |
 | 73 | Bounded telemetry pipelines, batching, and graceful shutdown | [Day_073_Bounded_Telemetry_Pipelines_Batching_and_Graceful_Shutdown.py](Day_073_Bounded_Telemetry_Pipelines_Batching_and_Graceful_Shutdown.py) |
+| 74 | Metrics aggregation, histogram merging, and cardinality limits | [Day_074_Metrics_Aggregation_Histogram_Merging_and_Cardinality_Limits.py](Day_074_Metrics_Aggregation_Histogram_Merging_and_Cardinality_Limits.py) |
 
-> **Next lesson:** Day 74 — Metrics aggregation, histogram merging, and cardinality limits.
+> **Next lesson:** Day 75 — Service level indicators, rolling windows, and multi-window burn-rate alerts.
 
 ---
