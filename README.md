@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 74 completed on December 27, 2026.
+**Current progress:** Day 75 completed on December 28, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -164,7 +164,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 72 | Distributed tracing, context propagation, and tail-based sampling | [Day_072_Distributed_Tracing_Context_Propagation_and_Tail_Based_Sampling.py](Day_072_Distributed_Tracing_Context_Propagation_and_Tail_Based_Sampling.py) |
 | 73 | Bounded telemetry pipelines, batching, and graceful shutdown | [Day_073_Bounded_Telemetry_Pipelines_Batching_and_Graceful_Shutdown.py](Day_073_Bounded_Telemetry_Pipelines_Batching_and_Graceful_Shutdown.py) |
 | 74 | Metrics aggregation, histogram merging, and cardinality limits | [Day_074_Metrics_Aggregation_Histogram_Merging_and_Cardinality_Limits.py](Day_074_Metrics_Aggregation_Histogram_Merging_and_Cardinality_Limits.py) |
+| 75 | Service level indicators, rolling windows, and multi-window burn-rate alerts | [Day_075_Service_Level_Indicators_Rolling_Windows_and_Multi_Window_Burn_Rate_Alerts.py](Day_075_Service_Level_Indicators_Rolling_Windows_and_Multi_Window_Burn_Rate_Alerts.py) |
 
-> **Next lesson:** Day 75 — Service level indicators, rolling windows, and multi-window burn-rate alerts.
+> **Next lesson:** Day 76 — Alert deduplication, escalation, and incident lifecycle management.
 
 ---
