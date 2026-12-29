@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 75 completed on December 28, 2026.
+**Current progress:** Day 76 completed on December 29, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -165,7 +165,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 73 | Bounded telemetry pipelines, batching, and graceful shutdown | [Day_073_Bounded_Telemetry_Pipelines_Batching_and_Graceful_Shutdown.py](Day_073_Bounded_Telemetry_Pipelines_Batching_and_Graceful_Shutdown.py) |
 | 74 | Metrics aggregation, histogram merging, and cardinality limits | [Day_074_Metrics_Aggregation_Histogram_Merging_and_Cardinality_Limits.py](Day_074_Metrics_Aggregation_Histogram_Merging_and_Cardinality_Limits.py) |
 | 75 | Service level indicators, rolling windows, and multi-window burn-rate alerts | [Day_075_Service_Level_Indicators_Rolling_Windows_and_Multi_Window_Burn_Rate_Alerts.py](Day_075_Service_Level_Indicators_Rolling_Windows_and_Multi_Window_Burn_Rate_Alerts.py) |
+| 76 | Alert deduplication, escalation, and incident lifecycle management | [Day_076_Alert_Deduplication_Escalation_and_Incident_Lifecycle_Management.py](Day_076_Alert_Deduplication_Escalation_and_Incident_Lifecycle_Management.py) |
 
-> **Next lesson:** Day 76 — Alert deduplication, escalation, and incident lifecycle management.
+> **Next lesson:** Day 77 — Incident timeline reconstruction, evidence correlation, and postmortem automation.
 
 ---
