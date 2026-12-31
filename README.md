@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 77 completed on December 30, 2026.
+**Current progress:** Day 78 completed on December 31, 2026.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -167,7 +167,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 75 | Service level indicators, rolling windows, and multi-window burn-rate alerts | [Day_075_Service_Level_Indicators_Rolling_Windows_and_Multi_Window_Burn_Rate_Alerts.py](Day_075_Service_Level_Indicators_Rolling_Windows_and_Multi_Window_Burn_Rate_Alerts.py) |
 | 76 | Alert deduplication, escalation, and incident lifecycle management | [Day_076_Alert_Deduplication_Escalation_and_Incident_Lifecycle_Management.py](Day_076_Alert_Deduplication_Escalation_and_Incident_Lifecycle_Management.py) |
 | 77 | Incident timeline reconstruction, evidence correlation, and postmortem automation | [Day_077_Incident_Timeline_Reconstruction_Evidence_Correlation_and_Postmortem_Automation.py](Day_077_Incident_Timeline_Reconstruction_Evidence_Correlation_and_Postmortem_Automation.py) |
+| 78 | Safe remediation automation, approval policies, and rollback verification | [Day_078_Safe_Remediation_Automation_Approval_Policies_and_Rollback_Verification.py](Day_078_Safe_Remediation_Automation_Approval_Policies_and_Rollback_Verification.py) |
 
-> **Next lesson:** Day 78 — Safe remediation automation, approval policies, and rollback verification.
+> **Next lesson:** Day 79 — Durable remediation workflows, crash recovery, and reconciliation.
 
 ---
