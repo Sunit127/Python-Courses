@@ -85,7 +85,7 @@ This repository contains a coherent **90-day Python learning + teaching course**
 
 ## 📚 Daily Lesson Index
 
-**Current progress:** Day 79 completed on January 1, 2027.
+**Current progress:** Day 80 completed on January 2, 2027.
 
 | Day | Topic | Lesson |
 |---:|---|---|
@@ -169,7 +169,8 @@ This repository contains a coherent **90-day Python learning + teaching course**
 | 77 | Incident timeline reconstruction, evidence correlation, and postmortem automation | [Day_077_Incident_Timeline_Reconstruction_Evidence_Correlation_and_Postmortem_Automation.py](Day_077_Incident_Timeline_Reconstruction_Evidence_Correlation_and_Postmortem_Automation.py) |
 | 78 | Safe remediation automation, approval policies, and rollback verification | [Day_078_Safe_Remediation_Automation_Approval_Policies_and_Rollback_Verification.py](Day_078_Safe_Remediation_Automation_Approval_Policies_and_Rollback_Verification.py) |
 | 79 | Durable remediation workflows, crash recovery, and reconciliation | [Day_079_Durable_Remediation_Workflows_Crash_Recovery_and_Reconciliation.py](Day_079_Durable_Remediation_Workflows_Crash_Recovery_and_Reconciliation.py) |
+| 80 | Transactional outboxes, idempotent command delivery, and lost acknowledgments | [Day_080_Transactional_Outboxes_Idempotent_Command_Delivery_and_Lost_Acknowledgments.py](Day_080_Transactional_Outboxes_Idempotent_Command_Delivery_and_Lost_Acknowledgments.py) |
 
-> **Next lesson:** Day 80 — Transactional outboxes, idempotent command delivery, and lost acknowledgments.
+> **Next lesson:** Day 81 — Concurrent outbox relays, expiring leases, and retry scheduling.
 
 ---
